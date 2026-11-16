@@ -9,6 +9,7 @@ if status is-interactive
     # Shell integrations
     starship init fish | source
     zoxide init --cmd cd fish | source
+    fzf --fish | source
 
     # Navigation
     alias ...='cd ../..'
