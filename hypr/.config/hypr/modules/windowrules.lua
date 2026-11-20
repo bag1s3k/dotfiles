@@ -112,6 +112,7 @@ hl.window_rule({
 	size = { "monitor_w * 0.7", "monitor_h * 0.75" },
 })
 
+-- Firefox floating extensions
 hl.on("window.open", function(w)
 	if w.class ~= "org.mozilla.firefox" then
 		return
