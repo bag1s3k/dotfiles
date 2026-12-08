@@ -1,0 +1,7 @@
+#!/bin/sh
+
+if [ "$(tput cols)" -ge 140 ]; then
+    exec delta --side-by-side "$@"
+else
+    exec delta "$@"
+fi

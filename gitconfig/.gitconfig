@@ -11,6 +11,7 @@
 	autocrlf = false
     editor = vim
 	fsmonitor = true
+    pager = auto-delta # Automatically toggle side-by-side based on terminal width
 [url "git@github.com:bag1s3k/"]
 	insteadOf = "bg:"
 [url "git@github.com:"]
@@ -24,6 +25,7 @@
 [diff]
 	context = 3
 	renames = copies
+    colorMoved = default
 [alias]
   s = status
   a = add
@@ -41,3 +43,13 @@
 	format = ssh
 [gpg "ssh"]
 	program = ssh-keygen
+[interactive]
+    diffFilter = delta --color-only
+[delta]
+    navigate = true
+    dark = true
+    line-numbers = true
+    keep-plus-minus-markers = true
+    syntax-theme = Catppuccin Frappe
+[merge]
+    conflictStyle = zdiff3
