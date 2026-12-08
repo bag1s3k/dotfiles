@@ -1,0 +1,5 @@
+--theme="Catppuccin Frappe"
+--style="numbers,changes,header"
+--italic-text=always
+--paging=auto
+--tabs=4
