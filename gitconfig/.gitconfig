@@ -51,5 +51,9 @@
     line-numbers = true
     keep-plus-minus-markers = true
     syntax-theme = Catppuccin Frappe
+    grep-output-type = ripgrep
+    blame-code-style = syntax
+[grep]
+    lineNumber = true
 [merge]
     conflictStyle = zdiff3
