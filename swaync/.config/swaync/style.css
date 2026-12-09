@@ -232,21 +232,33 @@
 }
 
 .widget-dnd switch {
-	background: @hover;
-	border-radius: var(--border-radius-s);
-	box-shadow: none;
-	padding: 2px;
-	transition: 200ms;
+    background: @background;
+    border-radius: var(--border-radius-s);
+    box-shadow: none;
+    padding: 2px;
+    transition: 200ms;
 }
 
 .widget-dnd switch slider {
-	background: @text;
-	border-radius: var(--border-radius-s);
+    background: @text;
+    border-radius: var(--border-radius-s);
+    transition: 200ms;
 }
 
-.widget-dnd switch:hover,
+.widget-dnd switch:hover {
+    background: @hover;
+}
+
 .widget-dnd switch:checked {
-	background-color: @selected;
+    background: @selected;
+}
+
+.widget-dnd switch:checked slider {
+    background: @background;
+}
+
+.widget-dnd switch:checked:hover {
+    background: alpha(@selected, 0.8);
 }
 
 /* -- Notifications Widget -- */
