@@ -36,6 +36,9 @@ if status is-interactive
     alias gm='g m'
     alias gcd='cd $(git rev-parse --show-toplevel)'
 
+    # System
+    alias logout="command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"
+
     # Yazi
     function y
         set tmp (mktemp -t "yazi-cwd.XXXXXX")
