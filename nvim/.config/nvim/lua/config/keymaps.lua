@@ -16,4 +16,9 @@ wk.add({
     group = "Apps",
     icon = { icon = "󰀻", color = "yellow" },
   },
+  {
+    "<leader>m",
+    group = "Merge conflicts",
+    icon = { icon = "", color = "orange" },
+  },
 })
